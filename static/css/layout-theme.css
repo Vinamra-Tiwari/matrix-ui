@@ -1,0 +1,276 @@
+.sidebar {
+    background: linear-gradient(180deg, var(--surface-1) 0%, rgba(12, 12, 14, .96) 100%);
+    border-right: 1px solid var(--border-soft);
+    backdrop-filter: blur(12px);
+    transition: width .28s cubic-bezier(.4, 0, .2, 1), background .3s ease;
+}
+
+/* Gold top accent line */
+.sidebar::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(var(--gold-500), .5), transparent);
+    transition: opacity .3s ease;
+}
+
+/* Brand */
+.sidebar-brand {
+    font-weight: 700;
+    letter-spacing: .25em;
+    color: rgb(var(--gold-400));
+    border-bottom: 1px solid var(--border-soft);
+    transition: border-color .3s ease;
+}
+
+/* Nav links */
+.sidebar-nav a {
+    color: rgb(var(--text-muted));
+    transition: all .18s ease;
+}
+
+.sidebar-nav a:hover {
+    background: rgba(var(--gold-500), .12);
+    color: rgb(var(--gold-300));
+}
+
+.sidebar-nav a.active {
+    background: rgba(var(--gold-500), .18);
+    color: rgb(var(--gold-300));
+    box-shadow: 0 0 12px rgba(var(--gold-500), .15) inset;
+}
+
+.nav-icon {
+    width: 20px;
+    text-align: center;
+}
+
+.topbar {
+    background: linear-gradient(to bottom,
+            rgba(0, 0, 0, .45),
+            rgba(0, 0, 0, .0));
+    border-bottom: 1px solid var(--border-soft);
+    backdrop-filter: blur(10px);
+    transition: background .3s ease, border-color .3s ease;
+}
+
+.content {
+    background: radial-gradient(circle at 30% 20%,
+            rgba(var(--gold-500), .06),
+            transparent 40%);
+    transition: background .3s ease;
+}
+
+.theme-toggle {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, .04);
+    border: 1px solid rgba(255, 255, 255, .07);
+    cursor: pointer;
+    font-size: 16px;
+    transition: all .18s ease;
+    flex-shrink: 0;
+}
+
+.theme-toggle:hover {
+    background: rgba(var(--gold-500), .1);
+    border-color: rgba(var(--gold-500), .25);
+}
+
+
+.app.collapsed .sidebar-nav {
+    align-items: center;
+}
+
+.app.collapsed .sidebar-nav a {
+    width: 48px;
+    height: 48px;
+    justify-content: center;
+    border-radius: 14px;
+    padding: 0;
+}
+
+.app.collapsed .sidebar-nav a:hover {
+    background: rgba(var(--gold-500), .18);
+    box-shadow: 0 0 12px rgba(var(--gold-500), .25) inset;
+}
+
+.app.collapsed .sidebar-nav a.active {
+    background: rgba(var(--gold-500), .28);
+    box-shadow:
+        0 0 14px rgba(var(--gold-500), .45),
+        0 0 0 1px rgba(var(--gold-500), .35) inset;
+}
+
+.app.collapsed .sidebar-brand {
+    justify-content: center;
+    letter-spacing: 0;
+}
+
+
+/* =================================================
+   LIGHT THEME SHELL OVERRIDES
+   Activates when .app has class "light"
+===================================================== */
+
+.app.light .sidebar {
+    background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(250, 249, 246) 100%);
+    border-right: 1px solid rgba(0, 0, 0, .08);
+}
+
+.app.light .sidebar::before {
+    background: linear-gradient(90deg, transparent, rgba(var(--gold-500), .35), transparent);
+}
+
+.app.light .sidebar-brand {
+    color: rgb(var(--gold-400));
+    border-bottom: 1px solid rgba(0, 0, 0, .06);
+}
+
+.app.light .sidebar-nav a {
+    color: rgb(var(--text-muted));
+}
+
+.app.light .sidebar-nav a:hover {
+    background: rgba(var(--gold-500), .08);
+    color: rgb(var(--gold-400));
+}
+
+.app.light .sidebar-nav a.active {
+    background: rgba(var(--gold-500), .12);
+    color: rgb(var(--gold-300));
+    box-shadow: 0 0 0 1px rgba(var(--gold-500), .2) inset;
+}
+
+.app.light .sidebar-footer {
+    border-top: 1px solid rgba(0, 0, 0, .06);
+}
+
+.app.light .sidebar-nav::-webkit-scrollbar-thumb {
+    background: rgba(var(--gold-500), .2);
+}
+
+.app.light .topbar {
+    background: linear-gradient(to bottom,
+            rgba(240, 233, 210, 0.98),
+            rgba(235, 228, 205, 0.96));
+    border-bottom: 1px solid rgba(180, 130, 10, 0.18);
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.07);
+    backdrop-filter: blur(10px);
+}
+
+/* Icon buttons in light topbar */
+.app.light .topbar button {
+    background: rgba(255, 255, 255, 0.55);
+    border-color: rgba(180, 130, 10, 0.18);
+    color: rgb(60, 50, 20);
+}
+
+.app.light .topbar button:hover {
+    background: rgba(180, 130, 10, 0.12);
+    border-color: rgba(180, 130, 10, 0.35);
+}
+
+.app.light .content {
+    background:
+        radial-gradient(ellipse 60% 40% at 20% 10%, rgba(218, 165, 32, 0.06), transparent 55%),
+        radial-gradient(ellipse 50% 30% at 80% 80%, rgba(218, 165, 32, 0.04), transparent 50%),
+        rgb(245, 244, 241);
+}
+
+.app.light .theme-toggle {
+    background: rgba(255, 255, 255, 0.55);
+    border-color: rgba(180, 130, 10, 0.2);
+    color: rgb(60, 50, 20);
+}
+
+.app.light .theme-toggle:hover {
+    background: rgba(180, 130, 10, 0.14);
+    border-color: rgba(180, 130, 10, 0.4);
+}
+
+.app.light.collapsed .sidebar-nav a:hover {
+    background: rgba(180, 130, 10, 0.1);
+    box-shadow: 0 0 10px rgba(180, 130, 10, 0.12) inset;
+}
+
+.app.light.collapsed .sidebar-nav a.active {
+    background: rgba(180, 130, 10, 0.18);
+    box-shadow:
+        0 0 12px rgba(180, 130, 10, 0.2),
+        0 0 0 1px rgba(180, 130, 10, 0.22) inset;
+}
+
+.app.light .topbar-search-pill {
+    background: rgba(255, 255, 255, 0.7) !important;
+    border-color: rgba(180, 130, 10, 0.22) !important;
+}
+
+.app.light .topbar-search-pill input {
+    color: rgb(40, 32, 10) !important;
+}
+
+.app.light .topbar-search-pill input::placeholder {
+    color: rgba(120, 100, 40, 0.6);
+}
+
+.app.light .topbar-search-pill svg {
+    color: rgba(120, 100, 40, 0.7);
+}
+
+.app.light .topbar-page-title-wrap>div:first-child {
+    color: rgb(30, 24, 8);
+}
+
+.app.light .topbar-page-title-wrap>div:last-child {
+    color: rgba(110, 88, 30, 0.75);
+}
+
+
+.user-row:hover {
+    background: rgba(var(--gold-500), .08);
+}
+
+.user-avatar {
+    background: linear-gradient(135deg, rgba(var(--gold-500), .25), rgba(var(--gold-400), .12));
+    border: 1px solid rgba(var(--gold-500), .2);
+    color: rgb(var(--gold-300));
+}
+
+.user-name {
+    color: rgb(var(--text-strong));
+}
+
+.user-role {
+    color: rgb(var(--text-muted));
+}
+
+
+.app.light .sidebar-footer {
+    border-top-color: rgba(0, 0, 0, .07);
+}
+
+.app.light .user-row:hover {
+    background: rgba(180, 130, 10, .07);
+}
+
+.app.light .user-avatar {
+    background: linear-gradient(135deg, rgba(180, 130, 10, .2), rgba(160, 110, 5, .1));
+    border-color: rgba(180, 130, 10, .22);
+    color: rgb(120, 82, 0);
+}
+
+.app.light .user-name {
+    color: rgb(22, 20, 14);
+}
+
+.app.light .user-role {
+    color: rgb(110, 106, 96);
+}

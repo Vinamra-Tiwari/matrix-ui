@@ -1,0 +1,52 @@
+.dropdown-menu,
+.dropdown-menu.show,
+.dropdown-menu[data-bs-popper] {
+
+    /* Override Bootstrap light theme */
+    --bs-dropdown-bg: rgba(18,18,18,0.75);
+    --bs-dropdown-border-color: rgba(255,255,255,0.08);
+    --bs-dropdown-color: rgb(var(--text-strong));
+    --bs-dropdown-link-color: rgb(var(--text-strong));
+    --bs-dropdown-link-hover-color: rgb(var(--gold-300));
+    --bs-dropdown-link-hover-bg: rgba(var(--gold-500), .14);
+    --bs-dropdown-link-active-color: rgb(var(--gold-300));
+    --bs-dropdown-link-active-bg: rgba(var(--gold-500), .22);
+
+    /* Glass effect */
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+
+    border-radius: 16px;
+    padding: 8px;
+
+    box-shadow:
+        0 18px 60px rgba(0,0,0,.55),
+        0 0 0 1px rgba(255,255,255,.04) inset,
+        0 0 20px rgba(0,0,0,.35) inset,
+        0 0 22px rgba(var(--gold-500), .08);
+
+    animation: dropdownFade .25s ease;
+}
+
+/* Items */
+.dropdown-item {
+    border-radius: 10px;
+    transition: all .18s ease;
+}
+
+/* Divider */
+.dropdown-divider {
+    border-color: rgba(255,255,255,.08);
+}
+
+/* Entry animation */
+@keyframes dropdownFade {
+    from {
+        opacity: 0;
+        transform: translateY(-6px) scale(.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}

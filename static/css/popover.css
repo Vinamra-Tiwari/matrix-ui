@@ -1,0 +1,37 @@
+.popover {
+    --bs-popover-bg: rgba(18, 18, 18, .9);
+    --bs-popover-border-color: rgba(255, 255, 255, .08);
+    --bs-popover-header-bg: transparent;
+    --bs-popover-body-color: rgb(var(--text-strong));
+
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 14px 40px rgba(0, 0, 0, .55),
+        inset 0 1px 0 rgba(255, 255, 255, .05),
+        0 0 16px rgba(var(--gold-500), .08);
+}
+
+/* header */
+.popover-header {
+    color: rgb(var(--gold-400));
+    border-bottom: 1px solid rgba(255, 255, 255, .06);
+    font-weight: 500;
+}
+
+/* body */
+.popover-body {
+    font-size: .9rem;
+}
+
+/* arrow */
+.popover .popover-arrow::before,
+.popover .popover-arrow::after {
+    border-top-color: rgba(18, 18, 18, .9) !important;
+    border-bottom-color: rgba(18, 18, 18, .9) !important;
+    border-left-color: rgba(18, 18, 18, .9) !important;
+    border-right-color: rgba(18, 18, 18, .9) !important;
+}

@@ -1,0 +1,24 @@
+.empty {
+  text-align: center;
+  padding: 48px 24px;
+  border-radius: 18px;
+  border: 1px dashed rgba(255, 255, 255, .12);
+  background: rgba(255, 255, 255, .02);
+}
+
+.empty-icon {
+  font-size: 28px;
+  margin-bottom: 12px;
+  opacity: .6;
+}
+
+.empty-title {
+  font-size: var(--text-xl);
+  margin-bottom: 6px;
+}
+
+.empty-text {
+  color: rgb(var(--text-muted));
+  margin-bottom: 16px;
+  font-size: var(--text-sm);
+}

@@ -1,0 +1,63 @@
+/* text inputs */
+.form-control {
+    background: var(--surface-1);
+    border: 1px solid var(--border-soft);
+    color: rgb(var(--text-strong));
+    border-radius: var(--radius-lg);
+    padding: 10px 14px;
+    transition: border .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+/* placeholder */
+.form-control::placeholder {
+    color: rgb(var(--text-muted));
+}
+
+/* focus — subtle focus, not button glow */
+.form-control:focus {
+    background: var(--surface-2);
+    border-color: rgba(var(--gold-500), .45);
+    box-shadow: 0 0 0 1px rgba(var(--gold-500), .25);
+
+    color: rgb(var(--text-strong));
+}
+
+/* select */
+.form-select {
+    background: var(--surface-1);
+    border: 1px solid var(--border-soft);
+    color: rgb(var(--text-strong));
+    border-radius: var(--radius-lg);
+}
+
+.form-select:focus {
+    background: var(--surface-2);
+    border-color: rgba(var(--gold-500), .45);
+    box-shadow: 0 0 0 1px rgba(var(--gold-500), .25);
+
+}
+
+/* checkboxes & radios */
+.form-check-input {
+    background-color: var(--surface-1);
+    border: 1px solid var(--border-soft);
+}
+
+.form-check-input:checked {
+    background-color: rgb(var(--gold-500));
+    border-color: rgb(var(--gold-500));
+}
+
+/* range slider */
+.form-range::-webkit-slider-thumb {
+    background: rgb(var(--gold-500));
+}
+
+.form-range::-moz-range-thumb {
+    background: rgb(var(--gold-500));
+}
+
+/* helper text */
+.form-text {
+    color: rgb(var(--text-muted));
+}

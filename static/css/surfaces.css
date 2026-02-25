@@ -1,0 +1,44 @@
+/* base canvas (page background) */
+.surface-0 {
+    background: rgb(var(--bg-0));
+}
+
+/* sections (panels / layout areas) */
+.surface-1 {
+    background: linear-gradient(180deg,
+            rgba(255, 255, 255, 0.02),
+            rgba(255, 255, 255, 0.00)),
+        rgb(var(--bg-1));
+
+    border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+/* cards */
+.surface-2 {
+    background: linear-gradient(180deg,
+            rgba(255, 255, 255, 0.04),
+            rgba(255, 255, 255, 0.01)),
+        rgb(var(--bg-2));
+
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .35);
+}
+
+/* floating UI */
+.surface-3 {
+    background: linear-gradient(180deg,
+            rgba(255, 255, 255, 0.06),
+            rgba(255, 255, 255, 0.02)),
+        rgb(var(--bg-3));
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 25px 70px rgba(0, 0, 0, .55);
+}
+
+/* overlays */
+.surface-glass {
+    background: rgba(20, 20, 20, .55);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border: 1px solid rgba(255, 255, 255, .08);
+}

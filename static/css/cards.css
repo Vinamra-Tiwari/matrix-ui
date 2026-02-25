@@ -1,0 +1,36 @@
+.card {
+    background-color: var(--surface-1);
+    border: 1px solid rgba(var(--gold-500), 0.08);
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+/* image */
+.card-img-top {
+    border-radius: 25px 25px 0 0;
+}
+
+/* hover lift + gold edge */
+.card:hover {
+    border-color: rgba(var(--gold-500), 0.35);
+    box-shadow: 0 0 18px rgba(var(--gold-500), 0.08);
+    transform: translateY(-4px);
+}
+
+/* header + footer darker surface */
+.card-header,
+.card-footer {
+    background-color: var(--surface-2);
+    border: none;
+}
+
+/* title accent */
+.card-title {
+    color: rgb(var(--gold-500));
+    font-weight: 600;
+}
+
+/* text */
+.card-text {
+    color: rgb(var(--text-strong));
+}

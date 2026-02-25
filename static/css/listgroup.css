@@ -1,0 +1,49 @@
+.list-group {
+    --bs-list-group-bg: transparent;
+    --bs-list-group-border-color: rgba(255, 255, 255, .06);
+}
+
+/* base item */
+.list-group-item {
+    background: transparent;
+    color: rgb(var(--text-strong));
+    border: 1px solid rgba(255, 255, 255, .06);
+    border-left: none;
+    border-right: none;
+    padding: 14px 18px;
+    transition: background .18s ease, transform .12s ease;
+}
+
+/* first & last radius harmony with cards */
+.list-group-item:first-child {
+    border-top-left-radius: var(--radius-lg);
+    border-top-right-radius: var(--radius-lg);
+}
+
+.list-group-item:last-child {
+    border-bottom-left-radius: var(--radius-lg);
+    border-bottom-right-radius: var(--radius-lg);
+}
+
+/* hover */
+.list-group-item:hover {
+    background: rgba(var(--gold-500), .08);
+}
+
+/* active selection */
+.list-group-item.active {
+    background: rgba(var(--gold-500), .14);
+    color: rgb(var(--gold-300));
+    border-color: rgba(var(--gold-500), .25);
+}
+
+/* disabled */
+.list-group-item.disabled {
+    color: rgb(var(--text-muted));
+    background: transparent;
+}
+
+.card .list-group-item {
+    border-left: none;
+    border-right: none;
+}

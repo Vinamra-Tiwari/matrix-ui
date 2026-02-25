@@ -1,0 +1,80 @@
+/* base */
+.table {
+    --bs-table-bg: transparent;
+    --bs-table-border-color: rgba(255, 255, 255, .06);
+    color: rgb(var(--text-strong));
+    margin-bottom: 0;
+}
+
+/* header */
+.table thead th {
+    color: rgb(var(--text-muted));
+    font-weight: 500;
+    letter-spacing: .04em;
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+    background: transparent;
+}
+
+/* rows */
+.table tbody tr {
+    transition: background .18s ease, transform .12s ease;
+}
+
+/* hover focus (row highlight) */
+.table tbody tr:hover {
+    background: rgba(var(--gold-500), .08);
+}
+
+/* cells */
+.table td,
+.table th {
+    padding: 14px 18px;
+    border-top: 1px solid rgba(255, 255, 255, .05);
+}
+
+/* first row spacing harmony with cards */
+.table tbody tr:first-child td {
+    border-top: none;
+}
+
+/* striped */
+.table-striped>tbody>tr:nth-of-type(odd) {
+    background: rgba(255, 255, 255, .02);
+}
+
+/* active row */
+.table-active {
+    background: rgba(var(--gold-500), .14) !important;
+}
+
+/* contextual colors (connect to alerts/buttons) */
+.table-success {
+    background: rgba(var(--success), .12);
+}
+
+.table-danger {
+    background: rgba(var(--danger), .12);
+}
+
+.table-warning {
+    background: rgba(var(--warning), .14);
+}
+
+.table-info {
+    background: rgba(var(--info), .12);
+}
+
+/* inside cards */
+.card .table {
+    border-radius: inherit;
+    overflow: hidden;
+}
+
+/* TABLE BODY TEXT GOLD */
+.table tbody td {
+    color: rgb(var(--text-strong));
+}
+
+.table tbody td:nth-last-child(-n+2) {
+    color: rgb(var(--gold-500));
+}

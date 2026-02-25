@@ -1,0 +1,58 @@
+/* track */
+.progress {
+    height: 8px;
+    background: rgba(255, 255, 255, .06);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+/* bar base */
+.progress-bar {
+    background: rgb(var(--gold-500));
+    box-shadow:
+        0 0 10px rgba(var(--gold-500), .45),
+        0 0 20px rgba(var(--gold-500), .25);
+    transition: width .35s ease;
+}
+
+/* semantic colors */
+.progress-bar.bg-success {
+    background: rgb(var(--success));
+    box-shadow:
+        0 0 10px rgba(var(--success), .45),
+        0 0 18px rgba(var(--success), .25);
+}
+
+.progress-bar.bg-danger {
+    background: rgb(var(--danger));
+    box-shadow:
+        0 0 10px rgba(var(--danger), .45),
+        0 0 18px rgba(var(--danger), .25);
+}
+
+.progress-bar.bg-warning {
+    background: rgb(var(--warning));
+    box-shadow:
+        0 0 10px rgba(var(--warning), .45),
+        0 0 18px rgba(var(--warning), .25);
+}
+
+.progress-bar.bg-info {
+    background: rgb(var(--info));
+    box-shadow:
+        0 0 10px rgba(var(--info), .45),
+        0 0 18px rgba(var(--info), .25);
+}
+
+/* animated stripes */
+.progress-bar-striped {
+    background-image: linear-gradient(45deg,
+            rgba(255, 255, 255, .15) 25%,
+            transparent 25%,
+            transparent 50%,
+            rgba(255, 255, 255, .15) 50%,
+            rgba(255, 255, 255, .15) 75%,
+            transparent 75%,
+            transparent);
+    background-size: 1rem 1rem;
+}

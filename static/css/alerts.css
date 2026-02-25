@@ -1,0 +1,63 @@
+.alert {
+    background-color: var(--surface-1);
+    border: none;
+    border-left: 4px solid;
+    border-radius: 12px;
+    color: rgb(var(--text-strong));
+    padding: 14px 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+/* Primary */
+.alert-primary {
+    border-left-color: rgb(var(--gold-500));
+    background-color: rgba(var(--gold-500), 0.16);
+}
+
+/* Secondary */
+.alert-secondary {
+    border-left-color: rgb(var(--text-muted));
+    background-color: rgba(var(--text-muted), 0.18);
+}
+
+/* Success */
+.alert-success {
+    border-left-color: rgb(var(--success));
+    background-color: rgba(var(--success), 0.21);
+}
+
+/* Danger */
+.alert-danger {
+    border-left-color: rgb(var(--danger));
+    background-color: rgba(var(--danger), 0.18);
+}
+
+/* Warning */
+.alert-warning {
+    border-left-color: rgb(var(--warning));
+    background-color: rgba(var(--warning), 0.35);
+}
+
+/* Info */
+.alert-info {
+    border-left-color: rgb(var(--info));
+    background-color: rgba(var(--info), 0.20);
+}
+
+/* Light */
+.alert-light {
+    border-left-color: rgb(var(--text-strong));
+    background-color: rgba(var(--text-strong), 0.10);
+}
+
+/* Dark */
+.alert-dark {
+    border-left-color: rgb(var(--bg-3));
+    background-color: rgba(var(--bg-3), 0.20);
+}
+
+/* Hover lift */
+.alert:hover {
+    transform: translateY(-3px);
+}

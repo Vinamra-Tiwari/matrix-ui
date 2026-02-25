@@ -1,0 +1,85 @@
+
+.flex { display: flex; }
+.inline-flex { display: inline-flex; }
+
+.row { flex-direction: row; }
+.col { flex-direction: column; }
+
+.wrap { flex-wrap: wrap; }
+.no-wrap { flex-wrap: nowrap; }
+
+
+
+/* justify */
+.start { justify-content: flex-start; }
+.center { justify-content: center; }
+.end { justify-content: flex-end; }
+.between { justify-content: space-between; }
+.around { justify-content: space-around; }
+.evenly { justify-content: space-evenly; }
+
+/* align */
+.items-start { align-items: flex-start; }
+.items-center { align-items: center; }
+.items-end { align-items: flex-end; }
+.items-stretch { align-items: stretch; }
+
+/* self */
+.self-start { align-self: flex-start; }
+.self-center { align-self: center; }
+.self-end { align-self: flex-end; }
+
+/* =========================================
+   FLEX GAP
+========================================= */
+
+.gap-0 { gap: 0; }
+.gap-xs { gap: .25rem; }
+.gap-sm { gap: .5rem; }
+.gap-md { gap: 1rem; }
+.gap-lg { gap: 1.5rem; }
+.gap-xl { gap: 2rem; }
+.gap-2xl { gap: 3rem; }
+
+/* =========================================
+   FLEX BEHAVIOR
+========================================= */
+
+.grow { flex: 1 1 0; }
+.grow-0 { flex-grow: 0; }
+.shrink-0 { flex-shrink: 0; }
+
+.full { width: 100%; }
+.h-full { height: 100%; }
+
+/* =========================================
+   STACKS
+========================================= */
+
+.hstack {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+}
+
+.vstack {
+  display: flex;
+  flex-direction: column;
+}
+
+/* auto spacing */
+.push-right { margin-left: auto; }
+.push-bottom { margin-top: auto; }
+
+/* =========================================
+   RESPONSIVE FLEX
+========================================= */
+
+@media (max-width: 768px) {
+  .md-col { flex-direction: column; }
+  .md-row { flex-direction: row; }
+}
+
+@media (max-width: 640px) {
+  .sm-col { flex-direction: column; }
+}

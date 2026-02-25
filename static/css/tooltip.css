@@ -1,0 +1,27 @@
+.tooltip {
+    --bs-tooltip-bg: rgba(20, 20, 20, .92);
+    --bs-tooltip-color: rgb(var(--text-strong));
+    --bs-tooltip-border-radius: 8px;
+    --bs-tooltip-opacity: 1;
+
+    backdrop-filter: blur(10px) saturate(140%);
+    -webkit-backdrop-filter: blur(10px) saturate(140%);
+}
+
+/* inner box */
+.tooltip-inner {
+    border: 1px solid rgba(255, 255, 255, .08);
+    box-shadow:
+        0 6px 18px rgba(0, 0, 0, .45),
+        0 0 10px rgba(var(--gold-500), .08);
+    padding: 6px 10px;
+    font-size: .85rem;
+}
+
+/* arrow color fix */
+.tooltip .tooltip-arrow::before {
+    border-top-color: rgba(20, 20, 20, .92) !important;
+    border-bottom-color: rgba(20, 20, 20, .92) !important;
+    border-left-color: rgba(20, 20, 20, .92) !important;
+    border-right-color: rgba(20, 20, 20, .92) !important;
+}

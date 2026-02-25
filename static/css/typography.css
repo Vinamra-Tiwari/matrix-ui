@@ -1,0 +1,117 @@
+:root {
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-md: 14px;
+  --text-lg: 16px;
+  --text-xl: 18px;
+  --text-2xl: 22px;
+  --text-3xl: 28px;
+  --text-4xl: 36px;
+}
+
+body {
+  font-size: var(--text-md);
+  line-height: 1.6;
+  color: rgb(var(--text-strong));
+  font-weight: 400;
+}
+
+/* headings reset */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0;
+}
+
+
+/* page titles */
+.display {
+  font-size: var(--text-4xl);
+  font-weight: 600;
+}
+
+.title {
+  font-size: var(--text-3xl);
+  font-weight: 600;
+}
+
+/* section headers */
+.heading {
+  font-size: var(--text-2xl);
+  font-weight: 600;
+}
+
+/* component titles */
+.subheading {
+  font-size: var(--text-xl);
+  font-weight: 600;
+}
+
+/* normal text */
+.body {
+  font-size: var(--text-md);
+}
+
+/* supporting info */
+.muted {
+  color: rgb(var(--text-muted));
+}
+
+.subtle {
+  color: rgb(var(--text-soft));
+}
+
+/* small UI labels */
+.label {
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+.caption {
+  font-size: var(--text-xs);
+  color: rgb(var(--text-muted));
+}
+
+
+
+.bold {
+  font-weight: 600;
+}
+
+.medium {
+  font-weight: 500;
+}
+
+.light {
+  font-weight: 400;
+}
+
+.upper {
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.metric {
+  font-size: var(--text-3xl);
+  font-weight: 600;
+  letter-spacing: .02em;
+}
+
+.metric-sm {
+  font-size: var(--text-xl);
+  font-weight: 600;
+}
+
+/* Override Bootstrap muted text for dark theme */
+.text-muted {
+  color: rgba(255, 255, 255, 0.6) !important;
+}

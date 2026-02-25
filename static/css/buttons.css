@@ -1,0 +1,87 @@
+.btn {
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 500;
+    padding: 10px 22px;
+    transition: all .25s ease;
+    border: 1px solid transparent;
+}
+
+/* PRIMARY — accent action */
+.btn-primary {
+    background: var(--surface-1);
+    border-color: rgb(var(--gold-500));
+    color: rgb(var(--gold-500));
+}
+
+.btn-primary:hover {
+    background: rgb(var(--gold-500));
+    color: black;
+    box-shadow: 0 0 12px rgba(var(--gold-500), .35);
+}
+
+/* OUTLINE PRIMARY */
+.btn-outline-primary {
+    background: transparent;
+    border-color: rgb(var(--gold-500));
+    color: rgb(var(--gold-500));
+}
+
+.btn-outline-primary:hover {
+    background: rgb(var(--gold-500));
+    color: black;
+    box-shadow: 0 0 10px rgba(var(--gold-500), .25);
+}
+
+/* SECONDARY — neutral surface */
+.btn-secondary {
+    background: var(--surface-2);
+    color: rgb(var(--text-strong));
+    border-color: var(--border-soft);
+}
+
+.btn-secondary:hover {
+    background: rgb(var(--bg-3));
+}
+
+/* DISABLED */
+.btn:disabled,
+.btn.disabled {
+    opacity: .45;
+    box-shadow: none;
+}
+
+/* ACTIVE / PRESSED */
+.btn:active {
+    transform: translateY(1px);
+    filter: brightness(.95);
+}
+
+/* Shared button template */
+.btn[class*="btn-"]:not(.btn-outline-primary):not(.btn-secondary) {
+    background: var(--surface-1);
+    border: 1px solid rgba(var(--bs-btn-color-rgb), .55);
+    color: rgb(var(--bs-btn-color-rgb));
+}
+
+/* Hover behavior for all semantic buttons */
+.btn[class*="btn-"]:not(.btn-outline-primary):not(.btn-secondary):hover {
+    background: rgba(var(--bs-btn-color-rgb), .12);
+    color: rgb(var(--bs-btn-color-rgb));
+    border-color: rgb(var(--bs-btn-color-rgb));
+    box-shadow: 0 0 14px rgba(var(--bs-btn-color-rgb), .45);
+}
+
+
+[class*="btn-outline-"] {
+    background: transparent;
+    border: 1px solid currentColor;
+}
+
+[class*="btn-outline-"]:hover {
+    background: rgba(var(--bs-btn-color-rgb), .12);
+    color: rgb(var(--bs-btn-color-rgb));
+    box-shadow: 0 0 14px rgba(var(--bs-btn-color-rgb), .45);
+}
+

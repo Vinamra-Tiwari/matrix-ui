@@ -1,0 +1,287 @@
+:root {
+
+    /* Gold Accent */
+    --gold-500: 218, 165, 32;
+    --gold-400: 235, 190, 60;
+    --gold-300: 255, 215, 120;
+
+    /* Dark Surfaces — */
+    --bg-0: 5, 5, 6;
+    /* page */
+    --bg-1: 12, 12, 14;
+    /* sections */
+    --bg-2: 18, 18, 22;
+    /* cards */
+    --bg-3: 24, 24, 28;
+    /* floating / borders */
+
+    /* Text */
+    --text-strong: 245, 245, 245;
+    --text-muted: 150, 150, 150;
+
+    /* Semantic Colors */
+    --success: 61, 220, 132;
+    --danger: 255, 92, 92;
+    --warning: 255, 176, 32;
+    --info: 61, 165, 255;
+}
+
+:root {
+
+    --bs-primary: rgb(var(--gold-500));
+    --bs-primary-rgb: var(--gold-500);
+
+    --bs-body-bg: rgb(var(--bg-0));
+    --bs-body-color: rgb(var(--text-strong));
+
+    --bs-secondary: rgb(var(--bg-3));
+    --bs-success: rgb(var(--success));
+    --bs-danger: rgb(var(--danger));
+    --bs-warning: rgb(var(--warning));
+    --bs-info: rgb(var(--info));
+    --bs-light: #e6e6e6;
+    --bs-dark: #111111;
+
+    /* borders */
+    --border-soft: rgba(255, 255, 255, 0.08);
+    --border-strong: rgba(var(--gold-500), 0.5);
+
+    /* surfaces */
+    --surface-1: rgb(var(--bg-1));
+    --surface-2: rgb(var(--bg-2));
+
+    /* radius */
+    --bs-border-radius: 0.6rem;
+    --radius-md: 0.75rem;
+    --radius-lg: 1.2rem;
+    --radius-xl: 1.8rem;
+
+    /* glass tokens */
+    --glass-bg: rgba(20, 20, 20, 0.55);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --glass-highlight: rgba(var(--gold-500), 0.25);
+    --glass-blur: blur(14px);
+}
+
+
+.app.light {
+
+    /* Gold */
+    --gold-500: 180, 130, 10;
+    --gold-400: 160, 110, 5;
+    --gold-300: 120, 82, 0;
+
+    /* Light Surfaces */
+    --bg-0: 245, 244, 240;
+    /* page */
+    --bg-1: 255, 255, 255;
+    /* sections / sidebar */
+    --bg-2: 250, 249, 246;
+    /* cards */
+    --bg-3: 238, 236, 230;
+    /* floating / borders */
+
+    /* Text */
+    --text-strong: 22, 20, 14;
+    --text-muted: 110, 106, 96;
+
+    /* Bootstrap overrides */
+    --bs-body-bg: rgb(var(--bg-0));
+    --bs-body-color: rgb(var(--text-strong));
+
+    /* Borders flip to dark-on-light */
+    --border-soft: rgba(0, 0, 0, 0.08);
+    --border-strong: rgba(var(--gold-500), 0.5);
+
+    /* Surfaces */
+    --surface-1: rgb(var(--bg-1));
+    --surface-2: rgb(var(--bg-2));
+
+    /* Glass */
+    --glass-bg: rgba(255, 255, 255, 0.72);
+    --glass-border: rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- GLOBAL ELEMENTS ---------- */
+
+body {
+    background: var(--bs-body-bg);
+    color: var(--bs-body-color);
+    transition: background .3s ease, color .3s ease;
+}
+
+a {
+    color: rgb(var(--gold-400));
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(var(--gold-300));
+}
+
+.btn:focus,
+.form-control:focus {
+    box-shadow: none;
+}
+
+/* ---------- BACKGROUND VIDEO ---------- */
+
+.bg-video {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.12;
+    pointer-events: none;
+}
+
+/* ---------- SEMANTIC BUTTON COLOR ---------- */
+
+.btn-primary {
+    --bs-btn-color-rgb: var(--gold-500);
+}
+
+.btn-success {
+    --bs-btn-color-rgb: var(--success);
+}
+
+.btn-danger {
+    --bs-btn-color-rgb: var(--danger);
+}
+
+.btn-warning {
+    --bs-btn-color-rgb: var(--warning);
+}
+
+.btn-info {
+    --bs-btn-color-rgb: var(--info);
+}
+
+.btn-light {
+    --bs-btn-color-rgb: var(--text-strong);
+}
+
+.btn-dark {
+    --bs-btn-color-rgb: var(--bg-3);
+}
+
+
+
+/* Page background */
+.app.light,
+.app.light .content {
+    background-color: rgb(245, 244, 241);
+    color: rgb(22, 20, 14);
+}
+
+/* Cards */
+.app.light .card {
+    background-color: rgb(255, 255, 255);
+    border-color: rgba(0, 0, 0, 0.07);
+    color: rgb(22, 20, 14);
+}
+
+.app.light .card-header,
+.app.light .card-footer {
+    background-color: rgb(245, 244, 241);
+    border-color: rgba(0, 0, 0, 0.06);
+}
+
+/* Tables */
+.app.light .table {
+    --bs-table-color: rgb(22, 20, 14);
+    --bs-table-border-color: rgba(0, 0, 0, 0.08);
+    --bs-table-striped-color: rgb(22, 20, 14);
+    --bs-table-striped-bg: rgba(0, 0, 0, 0.02);
+    --bs-table-hover-color: rgb(22, 20, 14);
+    --bs-table-hover-bg: rgba(0, 0, 0, 0.03);
+    color: rgb(22, 20, 14);
+}
+
+.app.light .table th {
+    color: rgb(110, 106, 96);
+    border-bottom-color: rgba(0, 0, 0, 0.1);
+}
+
+.app.light .table td {
+    border-color: rgba(0, 0, 0, 0.06);
+}
+
+/* Form inputs */
+.app.light .form-control,
+.app.light .form-select {
+    background-color: rgb(255, 255, 255);
+    border-color: rgba(0, 0, 0, 0.14);
+    color: rgb(22, 20, 14);
+}
+
+.app.light .form-control:focus,
+.app.light .form-select:focus {
+    background-color: rgb(255, 255, 255);
+    border-color: rgba(180, 130, 10, 0.55);
+    color: rgb(22, 20, 14);
+    box-shadow: 0 0 0 3px rgba(180, 130, 10, 0.12);
+}
+
+.app.light .form-control::placeholder {
+    color: rgba(110, 106, 96, 0.6);
+}
+
+.app.light .form-label {
+    color: rgb(80, 76, 68);
+}
+
+/* Topbar */
+.app.light .topbar input[type="search"] {
+    color: rgb(22, 20, 14);
+}
+
+.app.light .topbar input[type="search"]::placeholder {
+    color: rgba(110, 106, 96, 0.65);
+}
+
+.app.light .topbar button {
+    background: rgba(0, 0, 0, 0.04);
+    border-color: rgba(0, 0, 0, 0.09);
+    color: rgb(22, 20, 14);
+}
+
+/* Text helpers */
+.app.light .text-muted {
+    color: rgba(110, 106, 96, 0.85) !important;
+}
+
+/* Alerts */
+.app.light .alert-info {
+    background: rgba(61, 165, 255, 0.08);
+    border-color: rgba(61, 165, 255, 0.25);
+    color: rgb(30, 90, 160);
+}
+
+.app.light .alert-warning {
+    background: rgba(255, 176, 32, 0.08);
+    border-color: rgba(255, 176, 32, 0.25);
+    color: rgb(140, 90, 0);
+}
+
+/* Surfaces */
+.app.light .surface-0 {
+    background: rgb(245, 244, 241);
+}
+
+.app.light .surface-1 {
+    background: rgb(255, 255, 255);
+    border-color: rgba(0, 0, 0, .06);
+}
+
+.app.light .surface-2 {
+    background: rgb(245, 244, 241);
+    border-color: rgba(0, 0, 0, .06);
+}
+
+.app.light .surface-3 {
+    background: rgb(238, 236, 230);
+    border-color: rgba(0, 0, 0, .08);
+}
