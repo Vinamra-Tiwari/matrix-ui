@@ -1,7 +1,6 @@
 <div align="center">
-  <img src="static/img/justblr-logo.png" alt="Matrix UI Logo" width="120" />
-  <h1>Matrix UI</h1>
-  <p><strong>A sleek, modern, and highly customizable UI component library with a premium aesthetic.</strong></p>
+  <h1>Matrix UI (Name Pending)</h1>
+  <p><strong>A sleek, modern, and highly customizable Bootstrap theme created for my personal projects, now open-sourced.</strong></p>
 
   [![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg)](https://opensource.org/licenses/MIT)
   [![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3.svg)](https://getbootstrap.com/)
@@ -12,9 +11,9 @@
 
 ## 📖 Overview
 
-**Matrix UI** is a meticulously crafted CSS framework designed for building rich, data-dense, and aesthetically premium web applications. Built on top of Bootstrap's robust foundation, it completely overhauls the visual language to offer stunning dark and light modes, "glassmorphism" effects, sophisticated typographic scales, and beautifully customized components right out of the box.
+This repository contains my personal CSS framework built on top of Bootstrap. I created it to quickly bootstrap rich, data-dense, and aesthetically premium web applications without having to rewrite custom CSS every time. 
 
-Whether you're building a dashboard, a SaaS platform, or a developer tool, Matrix UI provides the polish and structure needed to ship a world-class interface quickly.
+It completely overhauls the standard Bootstrap visual language to offer stunning dark and light modes, "glassmorphism" effects, sophisticated typographic scales, and beautifully customized components right out of the box. Feel free to clone it, tweak the tokens, and use it in your own projects!
 
 ---
 
